@@ -1,0 +1,25 @@
+# Sistema operacional
+Thumbs.db
+.DS_Store
+
+# Export bruto do LinkedIn (não utilizado no site)
+assets/Profile.pdf
+
+# Arquivos de trabalho, bases brutas (.gpkg/.tif/.geojson) e rascunhos em assets/LinkedIn
+assets/LinkedIn/*
+
+!assets/LinkedIn/Post_6_Dados_Socioambientais/
+assets/LinkedIn/Post_6_Dados_Socioambientais/*
+!assets/LinkedIn/Post_6_Dados_Socioambientais/mapa/
+assets/LinkedIn/Post_6_Dados_Socioambientais/mapa/*
+!assets/LinkedIn/Post_6_Dados_Socioambientais/mapa/mapa_restricoes_socioambientais_A3.pdf
+
+!assets/LinkedIn/Post_8_IA_Licenciamento/
+assets/LinkedIn/Post_8_IA_Licenciamento/*
+!assets/LinkedIn/Post_8_IA_Licenciamento/Post_8_prazos_condicionantes.png
+!assets/LinkedIn/Post_8_IA_Licenciamento/Post_8_IA_Licenciamento.pdf
+
+!assets/LinkedIn/Post_10_ASV_não_encerra_o_trabalho/
+assets/LinkedIn/Post_10_ASV_não_encerra_o_trabalho/*
+!assets/LinkedIn/Post_10_ASV_não_encerra_o_trabalho/Planejamento_de_Plantio_Compensatório_Pós-ASV.png
+!assets/LinkedIn/Post_10_ASV_não_encerra_o_trabalho/Planejamento_de_Plantio_Compensatório_pós_ASV.pdf
