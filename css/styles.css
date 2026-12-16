@@ -166,6 +166,7 @@ button {
   font-weight: 700;
   font-size: 0.95rem;
   color: var(--text-strong);
+  white-space: nowrap;
 }
 
 .brand-meta {
@@ -173,6 +174,7 @@ button {
   font-size: 0.72rem;
   color: var(--text-muted);
   font-weight: 500;
+  white-space: nowrap;
 }
 
 .nav-links {
@@ -1838,6 +1840,16 @@ button {
 /* ==========================================================================
    Responsividade (Tablet & Mobile)
    ========================================================================== */
+@media (max-width: 1180px) {
+  .brand-meta {
+    display: none;
+  }
+
+  .nav-links {
+    gap: 16px;
+  }
+}
+
 @media (max-width: 1024px) {
   .hero-grid,
   .eiv-layout,
