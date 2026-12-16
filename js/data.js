@@ -155,7 +155,7 @@ window.PORTFOLIO_DATA = {
       tools: "QGIS | Triagem CAR (APP, RL e Vegetação)",
       scope: "Geoprocessamento & GEE",
       description:
-        "Metodologia de triagem espacial em QGIS antes da vistoria de campo: cruzamento das bases do CAR (APP, Reserva Legal e remanescentes de vegetação nativa) para excluir sobreposições legalmente impedidas, delimitar polígonos tecnicamente viáveis de compensação e otimizar a execução de plantios (+2.700 mudas) e PRADs."
+        "Metodologia de triagem espacial em QGIS antes da vistoria de campo: cruzamento das bases do CAR (APP, Reserva Legal e remanescentes de vegetação nativa) para excluir sobreposições legalmente impedidas, delimitar polígonos tecnicamente viáveis de compensação e otimizar a execução de plantios compensatórios e PRADs."
     }
   }
 
