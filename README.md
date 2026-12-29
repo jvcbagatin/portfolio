@@ -6,7 +6,7 @@ Portfólio profissional de **João Vitor Bagatin** (Engenheiro Ambiental Pleno �
 
 ```text
 portfolio-joao-bagatin/
-├── index.html                  # Página principal com as 8 seções obrigatórias
+├── index.html                  # Página principal com as 9 seções obrigatórias
 ├── css/
 │   └── styles.css              # Identidade visual, grid responsivo, timeline e lightbox
 ├── js/

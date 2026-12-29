@@ -180,7 +180,7 @@ button {
 .nav-links {
   display: flex;
   align-items: center;
-  gap: 22px;
+  gap: 16px;
   list-style: none;
   margin: 0;
   padding: 0;
@@ -666,7 +666,70 @@ button {
 }
 
 /* ==========================================================================
-   Seção 3: Galeria Cartográfica & Estudos Técnicos
+   Seção 3: Perfil e Atuação
+   ========================================================================== */
+.section--divided {
+  border-top: 1px solid var(--border);
+}
+
+.practice-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  gap: 48px;
+  align-items: start;
+}
+
+.practice-list,
+.trait-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.practice-item,
+.trait-item {
+  padding: 18px 0;
+  border-top: 1px solid var(--border-strong);
+}
+
+.trait-item:last-child {
+  padding-bottom: 0;
+}
+
+.practice-name {
+  margin: 0 0 4px;
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text-strong);
+}
+
+.practice-text {
+  margin: 0;
+  font-size: 0.94rem;
+  color: var(--text-primary);
+}
+
+.practice-text strong {
+  color: var(--green-accent);
+}
+
+.trait-quote {
+  margin: 10px 0 0;
+  font-size: 0.88rem;
+  font-style: italic;
+  color: var(--text-muted);
+}
+
+.trait-quote cite {
+  display: block;
+  margin-top: 4px;
+  font-size: 0.8rem;
+  font-style: normal;
+  font-weight: 600;
+}
+
+/* ==========================================================================
+   Seção 4: Galeria Cartográfica & Estudos Técnicos
    ========================================================================== */
 .gallery-toolbar {
   display: flex;
@@ -1041,7 +1104,7 @@ button {
 }
 
 /* ==========================================================================
-   Seção 4: Trajetória Profissional (Timeline)
+   Seção 5: Trajetória Profissional (Timeline)
    ========================================================================== */
 .timeline {
   position: relative;
@@ -1146,7 +1209,7 @@ button {
 }
 
 /* ==========================================================================
-   Seção 5: Artigos e Publicações Técnicas (LinkedIn)
+   Seção 6: Artigos e Publicações Técnicas (LinkedIn)
    ========================================================================== */
 .articles-grid {
   display: grid;
@@ -1213,7 +1276,7 @@ button {
 }
 
 /* ==========================================================================
-   Seção 6: Recomendações Profissionais (Carrossel Horizontal)
+   Seção 7: Recomendações Profissionais (Carrossel Horizontal)
    ========================================================================== */
 .testimonials-carousel {
   display: flex;
@@ -1365,7 +1428,7 @@ button {
 }
 
 /* ==========================================================================
-   Seção 7: Formação, Certificações & Competências Técnicas
+   Seção 8: Formação, Certificações & Competências Técnicas
    ========================================================================== */
 .credentials-grid {
   display: grid;
@@ -1492,7 +1555,7 @@ button {
 }
 
 /* ==========================================================================
-   Seção 8: Rodapé e Chamada para Contato
+   Seção 9: Rodapé e Chamada para Contato
    ========================================================================== */
 .site-footer {
   background: var(--bg-page);
@@ -1840,18 +1903,47 @@ button {
 /* ==========================================================================
    Responsividade (Tablet & Mobile)
    ========================================================================== */
-@media (max-width: 1180px) {
+@media (max-width: 1260px) {
   .brand-meta {
+    display: none;
+  }
+}
+
+@media (max-width: 1099px) {
+  .nav-toggle {
+  display: inline-flex;
+  background: var(--bg-surface);
+  color: var(--text-strong);
+  border: 1px solid var(--border-strong);
+}
+
+  .header-actions .btn-primary {
     display: none;
   }
 
   .nav-links {
-    gap: 16px;
+    display: none;
+    position: absolute;
+    top: 72px;
+    left: 0;
+    right: 0;
+    background: var(--bg-page);
+    border-bottom: 1px solid var(--border);
+    padding: 16px 24px 20px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+    box-shadow: var(--shadow-md);
+  }
+
+  .nav-links.is-open {
+    display: flex;
   }
 }
 
 @media (max-width: 1024px) {
   .hero-grid,
+  .practice-grid,
   .eiv-layout,
   .footer-cta-box,
   .lightbox-dialog {
@@ -1888,36 +1980,6 @@ button {
 }
 
 @media (max-width: 860px) {
-  .nav-toggle {
-  display: inline-flex;
-  background: var(--bg-surface);
-  color: var(--text-strong);
-  border: 1px solid var(--border-strong);
-}
-
-  .header-actions .btn-primary {
-    display: none;
-  }
-
-  .nav-links {
-    display: none;
-    position: absolute;
-    top: 72px;
-    left: 0;
-    right: 0;
-    background: var(--bg-page);
-    border-bottom: 1px solid var(--border);
-    padding: 16px 24px 20px;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 14px;
-    box-shadow: var(--shadow-md);
-  }
-
-  .nav-links.is-open {
-    display: flex;
-  }
-
   .kpi-grid,
   .gallery-grid,
   .footer-meta-grid {
