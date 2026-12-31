@@ -309,6 +309,12 @@ button {
   border-color: var(--green-active);
 }
 
+.mono-tag--warn {
+  background: transparent;
+  color: var(--warn);
+  border-color: var(--warn);
+}
+
 .mono-tag--slate {
   background: transparent;
   color: var(--text-muted);
@@ -935,6 +941,16 @@ button {
   align-items: center;
   gap: 8px;
   margin-bottom: 12px;
+}
+
+.sim-note {
+  margin: 0 0 12px;
+  padding: 8px 12px;
+  border-left: 3px solid var(--warn);
+  background: var(--bg-page);
+  color: var(--text-primary);
+  font-size: 0.86rem;
+  line-height: 1.5;
 }
 
 .map-card-title {
