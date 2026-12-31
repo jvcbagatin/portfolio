@@ -45,7 +45,7 @@ portfolio-joao-bagatin/
 | `--text-muted` | #A3B3AA | Texto secundário e legendas |
 | `--text-on-accent` | #0F1A14 | Texto sobre #00D66E e #21A364 |
 | `--border` | rgba(255,255,255,0.08) | Borda padrão |
-| `--warn` | #F2C46D | Único tom fora da paleta: valores de restrição na matriz de alternativas |
+| `--warn` | #F2C46D | Único tom fora da paleta: valores de restrição na matriz de alternativas e avisos de simulação |
 
 Contraste (WCAG 2.1, mínimo AA 4,5:1 para texto normal):
 

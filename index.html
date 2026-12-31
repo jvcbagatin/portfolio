@@ -9,7 +9,16 @@
   <meta property="og:type" content="website">
   <meta property="og:title" content="João Vitor Bagatin — Engenheiro Ambiental Pleno | Licenciamento, SIG &amp; IA">
   <meta property="og:description" content="Portfólio técnico com mapas em QGIS/PyQGIS, séries multitemporais no Google Earth Engine, EIV, licenciamento ambiental e automação.">
-  <meta property="og:image" content="assets/Mapas/mapa_feed_1080x1350.png">
+  <meta property="og:url" content="https://jvcbagatin.github.io/portfolio/">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:image" content="https://jvcbagatin.github.io/portfolio/assets/Imagens/compartilhamento_1200x630.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="João Vitor Bagatin, Engenheiro Ambiental: licenciamento e condicionantes de usinas solares">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://jvcbagatin.github.io/portfolio/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
 
   <!-- Tipografia Técnica: Plus Jakarta Sans + JetBrains Mono -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -420,8 +429,8 @@
           <article class="map-card" data-category="restricoes">
             <div class="map-media-box" data-media-box>
               <img
-                src="assets/Mapas/mapa_feed_1080x1350.png"
-                data-fallback-src="assets/Mapas/mapa_restricoes_socioambientais_A3.png"
+                src="assets/Mapas/web/restricoes_previa.webp"
+                data-fallback-src="assets/Mapas/mapa_feed_1080x1350.png"
                 alt="Mapa de Restrições Socioambientais elaborado em QGIS e PyQGIS/GDAL"
                 class="map-media-img"
                 loading="lazy"
@@ -448,8 +457,12 @@
               <div class="map-card-meta">
                 <span class="mono-tag">Restrições Socioambientais</span>
                 <span class="mono-tag mono-tag--slate">QGIS + PyQGIS/GDAL</span>
+                <span class="mono-tag mono-tag--warn">Simulação</span>
               </div>
               <h3 class="map-card-title">Mapa de Restrições Socioambientais &amp; Matriz de Alternativas</h3>
+              <p class="sim-note">
+                <strong>Estudo demonstrativo.</strong> A linha de transmissão e os dois traçados são hipotéticos, criados para mostrar o método. As bases cartográficas são oficiais.
+              </p>
               <p class="map-card-desc">
                 Base estruturada em <strong>GeoPackage (<code>.gpkg</code>)</strong> em SIRGAS 2000 / UTM 22S com <strong>13 camadas oficiais</strong> (IAT/geoPR, CNUC/MMA, FUNAI, CECAV, IPHAN) e MDE Copernicus 30 m. Script <strong>PyQGIS/GDAL</strong> gera automaticamente a matriz quantitativa de interferências:
               </p>
@@ -507,7 +520,7 @@
           <article class="map-card" data-category="ia">
             <div class="map-media-box" data-media-box>
               <img
-                src="assets/LinkedIn/Post_8_IA_Licenciamento/Post_8_prazos_condicionantes.png"
+                src="assets/Mapas/web/condicionantes_previa.webp"
                 alt="Gráfico de prazos e matriz 90/60/30 dias gerados por Python e IA para condicionantes ambientais"
                 class="map-media-img"
                 loading="lazy"
@@ -534,10 +547,14 @@
               <div class="map-card-meta">
                 <span class="mono-tag mono-tag--accent">IA, Python &amp; Automação</span>
                 <span class="mono-tag">Lei 15.190/2025</span>
+                <span class="mono-tag mono-tag--warn">Simulação</span>
               </div>
               <h3 class="map-card-title">
                 Automação de Condicionantes com IA e Python (Lei 15.190/2025)
               </h3>
+              <p class="sim-note">
+                <strong>Estudo demonstrativo.</strong> A licença, a usina e os números são fictícios, criados para testar o fluxo.
+              </p>
               <p class="map-card-desc">
                 Pipeline híbrido para gestão de licenças: a IA extrai condicionantes de PDFs em JSON validado com triagem de nexo causal, e o script Python calcula prazos auditáveis (30 dias revisão / 120 dias renovação), classifica na matriz 90/60/30 dias e exporta Excel + calendário <code>.ics</code>.
               </p>
@@ -561,7 +578,7 @@
           <article class="map-card" data-category="gee">
             <div class="map-media-box" data-media-box>
               <img
-                src="assets/LinkedIn/Post_10_ASV_não_encerra_o_trabalho/Planejamento_de_Plantio_Compensatório_Pós-ASV.png"
+                src="assets/Mapas/web/pos_asv_previa.webp"
                 alt="Planejamento espacial de plantio compensatório pós-ASV utilizando QGIS e bases do CAR"
                 class="map-media-img"
                 loading="lazy"
@@ -617,8 +634,9 @@
               <div class="eiv-viewer">
                 <div class="map-media-box eiv-stage" id="eiv-stage-box">
                   <img
-                    src="assets/Mapas/01_Localizacao.png"
+                    src="assets/Mapas/web/01_localizacao_previa.webp"
                     alt="Prancha 01 — Localização do Empreendimento"
+                    loading="lazy"
                     class="map-media-img"
                     id="eiv-stage-img"
                   >
@@ -854,7 +872,7 @@
               </div>
               <h3 class="article-title">Automação de Condicionantes à luz da Lei 15.190/2025</h3>
               <p class="article-summary">
-                Uso de IA e Python para extração de PDF, triagem de nexo causal e matriz 90/60/30 dias para controle preventivo de vencimentos e exigências.
+                Teste com licença fictícia: uso de IA e Python para extração de PDF, triagem de nexo causal e matriz 90/60/30 dias para controle preventivo de vencimentos e exigências.
               </p>
             </div>
             <a href="https://www.linkedin.com/feed/update/urn:li:activity:7538211223222239232/" target="_blank" rel="noopener noreferrer" class="article-link">
@@ -886,7 +904,7 @@
               </div>
               <h3 class="article-title">Análise de Alternativas Locacionais em LTs com QGIS e PyQGIS</h3>
               <p class="article-summary">
-                Cruzamento automatizado de UCs, cavidades, sítios arqueológicos e TIs para comparação objetiva de traçados e redução de riscos de licenciamento.
+                Caso hipotético: cruzamento automatizado de UCs, cavidades, sítios arqueológicos e TIs para comparação objetiva de traçados e redução de riscos de licenciamento.
               </p>
             </div>
             <a href="https://www.linkedin.com/feed/update/urn:li:activity:7535648065064497152/" target="_blank" rel="noopener noreferrer" class="article-link">
@@ -1245,7 +1263,7 @@
             DISPONÍVEL PARA MUDANÇA IMEDIATA
           </span>
           <h2 class="footer-cta-title">
-            Pronto para atuar como Analista Ambiental Pleno em Energias Renováveis e Infraestrutura.
+            Pronto para atuar como Analista Ambiental Pleno ou Sênior em Energias Renováveis e Infraestrutura.
           </h2>
           <p class="footer-cta-text">
             Experiência comprovada em usinas solares, licenciamento ambiental completo, gestão de condicionantes, inventários florestais e automação em SIG. Vamos conversar sobre os desafios ambientais da sua operação.
@@ -1315,7 +1333,7 @@
       <div class="lightbox-media-pane" id="lightbox-media-pane">
         <img src="" alt="" class="lightbox-img" id="lightbox-img">
         <div class="lightbox-fallback">
-          <p class="lightbox-fallback-title">Arquivo de imagem não encontrado em assets/</p>
+          <p class="lightbox-fallback-title">Não foi possível carregar a imagem.</p>
           <p class="lightbox-fallback-path" id="lightbox-fallback-path"></p>
         </div>
 
@@ -1345,8 +1363,8 @@
           </button>
         </div>
 
-        <h3 class="lightbox-title" id="lightbox-title">Título do Mapa</h3>
-        <p class="lightbox-desc" id="lightbox-desc">Descrição técnica.</p>
+        <h3 class="lightbox-title" id="lightbox-title"></h3>
+        <p class="lightbox-desc" id="lightbox-desc"></p>
 
         <dl class="lightbox-specs">
           <div class="lightbox-spec-item">
